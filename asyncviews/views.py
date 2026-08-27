@@ -35,8 +35,12 @@ def sync_view(request):
 
 
 async def exercise_view(request):
+    print("Iniciando contagem assíncrona")
+
     for num in range(1, 6):
         await asyncio.sleep(1)
         print(num)
+
+    print("Contagem finalizada")
 
     return HttpResponse("Async view funcionando!")
